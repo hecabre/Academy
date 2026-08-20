@@ -1,0 +1,17 @@
+asgiref==3.12.1
+Django==5.2.16
+djangorestframework==3.17.1
+sqlparse==0.5.5
+django-cors-headers==4.9.0
+djangorestframework-simplejwt==5.5.1
+psycopg2-binary==2.9.10
+python-dotenv==1.1.1
+gunicorn==23.0.0
+whitenoise==6.9.0
+celery==5.5.3
+redis==5.2.1
+requests==2.32.3
+django-storages==1.14.4
+boto3==1.34.162
+Pillow==10.4.0
+stripe==11.1.1
